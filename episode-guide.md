@@ -142,11 +142,11 @@ Finding a home connects personal hopes to decisions made across a city. Bryan Ca
 
 Plans for social improvement can carry damaging assumptions about who belongs. Historian Thomas Leonard examines racism and eugenics among early professional economists and Progressive Era reformers. The conversation explores how claims of expertise shaped proposals for regulating society, offering a historical examination of the purposes and boundaries of reform.
 
-### S2E04 — Tracing an Epidemic
+### S2E04 — Why Bigger Markets Make Us Richer
 
-**Original episode:** [Sam Quinones on Heroin, the Opioid Epidemic, and Dreamland](https://www.econtalk.org/sam-quinones-on-heroin-the-opioid-epidemic-and-dreamland/)
+**Original episode:** [Roberts on Smith, Ricardo, and Trade](https://www.econtalk.org/roberts-on-smith-ricardo-and-trade/)
 
-How did prescription painkillers and heroin become connected in an American epidemic? Journalist Sam Quinones follows the people, businesses, and distribution networks behind the story. His reporting brings a human scale to a large catastrophe and raises questions about how decisions made in separate places can combine with devastating consequences.
+Why does a larger market make people richer, even when everyone starts out alike? In a solo episode, Russ Roberts revisits Adam Smith and David Ricardo, arguing that comparative advantage is only part of the story. Drawing on Buchanan, Yoon, and Romer, he makes the case that bigger markets reward specialization and innovation.
 
 ### S2E05 — After the Storm
 
