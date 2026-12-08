@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Unplanned · Season 2: Decisions, Discovery, and Better Solutions</title>
+    <link>https://bradjb911-creator.github.io/Unplanned_Hub/</link>
+    <description>Everyday rules and ambitious plans shape the choices available to us. This season explores how people diagnose problems, test solutions, and learn when events unfold differently from what they expected. Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+    <language>en-us</language>
+    <generator>Unplanned Podcasts static feed builder</generator>
+    <atom:link href="https://bradjb911-creator.github.io/Unplanned_Hub/feeds/season-2.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Unplanned Podcasts · an independent collection</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:image href="https://bradjb911-creator.github.io/Unplanned_Hub/assets/cover.jpg" />
+    <image>
+      <url>https://bradjb911-creator.github.io/Unplanned_Hub/assets/cover.jpg</url>
+      <title>Unplanned · Season 2: Decisions, Discovery, and Better Solutions</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/</link>
+    </image>
+    <item>
+      <title>The Space Beside the Curb</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e01</link>
+      <guid isPermaLink="false">urn:uuid:d350ba46-6827-5610-9222-35ec9618b830</guid>
+      <description>A parking space looks like a small piece of pavement. The rules surrounding it can shape an entire neighborhood. Donald Shoup explores parking requirements and the choices they encourage, inviting listeners to see familiar streets differently and consider how cities might use their space more effectively.
+
+Original episode: Donald Shoup on the Economics of Parking. Published: Mon, 14 Jun 2021 10:30:00 +0000. Source: https://www.econtalk.org/donald-shoup-on-the-economics-of-parking/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 14 Jun 2021 10:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/377c3d5a-439f-4ff0-ae34-37b155b2bf41/audio/d3b17af4-cdef-407b-a445-4b6433d7c49e/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="33014400" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:08:33</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>1</itunes:episode>
+    </item>
+    <item>
+      <title>Room to Build</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e02</link>
+      <guid isPermaLink="false">urn:uuid:ef6b8e85-54ea-5eb3-b210-7559919f8ba9</guid>
+      <description>Finding a home connects personal hopes to decisions made across a city. Bryan Caplan makes the case that restrictions on building contribute substantially to high housing costs. The conversation examines development, neighborhood change, and the possibilities and tradeoffs involved in making more room for people to live.
+
+Original episode: Why Housing Is Artificially Expensive and What Can Be Done About It (with Bryan Caplan). Published: Mon, 21 Oct 2024 10:30:00 +0000. Source: https://www.econtalk.org/why-housing-is-artificially-expensive-and-what-can-be-done-about-it-with-bryan-caplan/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 21 Oct 2024 10:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/3e375b92-00d7-459b-bc0a-5fce153b7859/audio/c32dc4cc-8e74-4bb8-87b5-b72641a5f141/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="64049840" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:06:26</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>2</itunes:episode>
+    </item>
+    <item>
+      <title>When Reform Excludes</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e03</link>
+      <guid isPermaLink="false">urn:uuid:7dd871a7-c2f7-5efc-a116-82399c7bc9ed</guid>
+      <description>Plans for social improvement can carry damaging assumptions about who belongs. Historian Thomas Leonard examines racism and eugenics among early professional economists and Progressive Era reformers. The conversation explores how claims of expertise shaped proposals for regulating society, offering a historical examination of the purposes and boundaries of reform.
+
+Original episode: Thomas Leonard on Race, Eugenics, and Illiberal Reformers. Published: Mon, 5 Dec 2016 06:30:00 +0000. Source: https://www.econtalk.org/thomas-leonard-on-race-eugenics-and-illiberal-reformers/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 5 Dec 2016 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/40fb6090-b3ce-42de-a3c2-e7205f250452/audio/3d112ed4-c326-4f05-a977-7ba598a2dbde/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="32792282" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:08:15</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>3</itunes:episode>
+    </item>
+    <item>
+      <title>Tracing an Epidemic</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e04</link>
+      <guid isPermaLink="false">urn:uuid:76ee3c5d-42db-506c-be8f-cbba183f4f6c</guid>
+      <description>How did prescription painkillers and heroin become connected in an American epidemic? Journalist Sam Quinones follows the people, businesses, and distribution networks behind the story. His reporting brings a human scale to a large catastrophe and raises questions about how decisions made in separate places can combine with devastating consequences.
+
+Original episode: Sam Quinones on Heroin, the Opioid Epidemic, and Dreamland. Published: Mon, 23 Jan 2017 06:30:00 +0000. Source: https://www.econtalk.org/sam-quinones-on-heroin-the-opioid-epidemic-and-dreamland/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 23 Jan 2017 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/163f7fd2-3b4d-43f3-b71b-e60514822863/audio/9efe28e9-104d-468e-b6f7-7be862d6d25e/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="33600831" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:09:56</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>4</itunes:episode>
+    </item>
+    <item>
+      <title>After the Storm</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e05</link>
+      <guid isPermaLink="false">urn:uuid:5d953e86-e2c4-5feb-b19b-c6719b00897c</guid>
+      <description>A hurricane leaves people without electricity and urgently needing supplies. What happens when prices rise? Michael Munger draws on the experience of a disaster to examine the choices facing buyers, sellers, and officials. Scarcity, fairness, and the arrival of essential goods make an abstract economic question immediate.
+
+Original episode: Michael Munger on Price Gouging. Published: Mon, 8 Jan 2007 12:15:00 +0000. Source: https://www.econtalk.org/munger-on-price-gouging/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 8 Jan 2007 12:15:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/27bfe15d-5473-45e0-8faa-0b053a264d94/mungergouging_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="14433176" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:00:08</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>5</itunes:episode>
+    </item>
+    <item>
+      <title>Learning Through Failure</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e06</link>
+      <guid isPermaLink="false">urn:uuid:43f8ecf2-31fb-51bc-b8c2-2a1c62b9be2c</guid>
+      <description>A promising plan meets a world it cannot fully anticipate. Tim Harford explores how experimentation, feedback, and adaptation help people find a better way forward. Drawing connections between planning, war, and ordinary decisions, the conversation asks how we can make mistakes informative and give successful ideas room to develop.
+
+Original episode: Tim Harford on Adapt and the Virtues of Failure. Published: Mon, 23 May 2011 06:30:00 +0000. Source: https://www.econtalk.org/harford-on-adapt-and-the-virtues-of-failure/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 23 May 2011 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/6c747343-e00f-41f8-9a2a-c0286ba3cf4f/harfordadapt_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="28178174" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:58:32</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>6</itunes:episode>
+    </item>
+    <item>
+      <title>The People Inside the Plan</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e07</link>
+      <guid isPermaLink="false">urn:uuid:bec921f3-4fd2-5a3b-ab04-1edb4983e79a</guid>
+      <description>A development plan can describe what a community needs while leaving its people little say in the answer. William Easterly argues that poverty policy too often overlooks individual rights and local initiative. The conversation examines the relationship between expertise, political power, and people’s ability to shape their own futures.
+
+Original episode: William Easterly on the Tyranny of Experts. Published: Mon, 16 Jun 2014 06:30:00 +0000. Source: https://www.econtalk.org/william-easterly-on-the-tyranny-of-experts/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 16 Jun 2014 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/0da9af6e-6a4c-4e5a-8a34-1b69715c9e57/audio/cf1ae0bf-1209-4238-bb59-dc42e1a15872/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="30905029" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:04:20</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>7</itunes:episode>
+    </item>
+    <item>
+      <title>Who Knows Enough to Plan?</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e08</link>
+      <guid isPermaLink="false">urn:uuid:fdb5e7df-4ab6-581d-92b2-568e7c4162f7</guid>
+      <description>Every economy depends on knowledge scattered across countless people. Peter Boettke revisits the debate over whether central planning can coordinate it, exploring the roles of prices, discovery, and entrepreneurship. The discussion also considers firms and artificial intelligence, asking how different institutions gather information and respond to change.
+
+Original episode: Who Won the Socialist Calculation Debate (with Peter Boettke). Published: Mon, 17 Feb 2025 11:30:00 +0000. Source: https://www.econtalk.org/who-won-the-socialist-calculation-debate-with-peter-boettke/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 17 Feb 2025 11:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/097b88ea-45ae-484c-8ea0-10ffbdd71ea8/audio/80d3e920-bcad-4b04-9829-a17f5252026f/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="78325600" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:21:17</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>8</itunes:episode>
+    </item>
+    <item>
+      <title>Choosing Among Imperfect Options</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s2e09</link>
+      <guid isPermaLink="false">urn:uuid:642a7442-6c82-530d-9f87-67fd5fbabaed</guid>
+      <description>Recognizing a problem is the beginning of choosing a remedy. Michael Munger examines how economists compare imperfect markets with imperfect government responses. The discussion considers institutional alternatives and the possibility of additional options, asking what we need to understand before deciding which arrangement is likely to work better.
+
+Original episode: Does Market Failure Justify Government Intervention? (with Michael Munger). Published: Mon, 17 Jun 2024 10:30:00 +0000. Source: https://www.econtalk.org/does-market-failure-justify-government-intervention-with-michael-munger/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 17 Jun 2024 10:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/81aafb34-d365-4b10-9a49-410ed6b7672d/audio/cb1e41d9-7f19-4c06-b9a6-be6c4fd8a7c2/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="65613686" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:08:04</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>9</itunes:episode>
+    </item>
+  </channel>
+</rss>

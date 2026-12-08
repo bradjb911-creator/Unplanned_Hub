@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Unplanned · Companion Conversations</title>
+    <link>https://bradjb911-creator.github.io/Unplanned_Hub/</link>
+    <description>Ten optional conversations to explore alongside the main seasons. Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+    <language>en-us</language>
+    <generator>Unplanned Podcasts static feed builder</generator>
+    <atom:link href="https://bradjb911-creator.github.io/Unplanned_Hub/feeds/companions.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Unplanned Podcasts · an independent collection</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:image href="https://bradjb911-creator.github.io/Unplanned_Hub/assets/cover.jpg" />
+    <image>
+      <url>https://bradjb911-creator.github.io/Unplanned_Hub/assets/cover.jpg</url>
+      <title>Unplanned · Companion Conversations</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/</link>
+    </image>
+    <item>
+      <title>Penny Lane on Loving and Loathing Kenny G</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-1</link>
+      <guid isPermaLink="false">urn:uuid:79e12b17-0e3c-53aa-a907-51cf7807d274</guid>
+      <description>An enormously popular musician can also inspire intense dislike. Filmmaker Penny Lane explores the phenomenon of Kenny G through her documentary, opening questions about musical taste, artistic judgment, and what people hear differently in the same performance.
+
+Original episode: Penny Lane on Loving and Loathing Kenny G. Published: Mon, 24 Jan 2022 11:30:00 +0000. Source: https://www.econtalk.org/penny-lane-on-loving-and-loathing-kenny-g/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 24 Jan 2022 11:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/1782c709-e443-49c9-9d13-c62a7c3bde77/audio/e9610c0f-4346-4bc7-a51e-a3fd7f7c7243/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="82103361" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:25:16</itunes:duration>
+    </item>
+    <item>
+      <title>Robert Frank on Success and Luck</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-2</link>
+      <guid isPermaLink="false">urn:uuid:fec55613-9efe-5e9e-967b-d7708cbc1d97</guid>
+      <description>Talent and effort can share a success story with circumstances nobody chose. Robert Frank examines the role of luck and argues for a progressive consumption tax. The conversation connects personal achievement to questions about opportunity, public resources, and responsibility.
+
+Original episode: Robert Frank on Success and Luck. Published: Mon, 11 Apr 2016 06:30:00 +0000. Source: https://www.econtalk.org/robert-frank-on-success-and-luck/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 11 Apr 2016 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/afb102be-6dd6-4f46-ae34-b259380fca47/audio/5d556e76-9576-4529-baff-55194448f31a/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="34382384" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:11:34</itunes:duration>
+    </item>
+    <item>
+      <title>Virginia Postrel on Textiles and the Fabric of Civilization</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-3</link>
+      <guid isPermaLink="false">urn:uuid:be3d8f44-82ba-5bf7-a065-a8b1ce8446ed</guid>
+      <description>The clothes we wear carry a long history of materials, ingenuity, and exchange. Virginia Postrel follows the development of textiles to explore how people solve problems, improve production, and connect distant communities. Familiar objects become a way to see the history of civilization.
+
+Original episode: Virginia Postrel on Textiles and the Fabric of Civilization. Published: Mon, 16 Nov 2020 06:30:00 +0000. Source: https://www.econtalk.org/virginia-postrel-on-textiles-and-the-fabric-of-civilization/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 16 Nov 2020 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/94d9d8c7-6542-4851-bea4-e063c7bd00e0/audio/5e622aba-71ba-4f6c-be61-cbbafc6bce57/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="32103345" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:06:40</itunes:duration>
+    </item>
+    <item>
+      <title>John McWhorter on the Evolution of Language and Words on the Move</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-4</link>
+      <guid isPermaLink="false">urn:uuid:eb0f7f5c-361b-519e-8237-6d48bde52283</guid>
+      <description>Words change as people put them to work. Linguist John McWhorter explores shifting meanings, Shakespeare’s unfamiliar English, and the functions of expressions such as “like.” Everyday speech becomes a lively record of invention that no single speaker directs.
+
+Original episode: John McWhorter on the Evolution of Language and Words on the Move. Published: Mon, 21 Aug 2017 06:30:00 +0000. Source: https://www.econtalk.org/john-mcwhorter-on-the-evolution-of-language-and-words-on-the-move/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 21 Aug 2017 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/2486b4e9-2f3e-479c-9514-135061149060/audio/cd787776-81ce-4901-9fe8-342b1d6536ce/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="31085394" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:04:42</itunes:duration>
+    </item>
+    <item>
+      <title>The Mysterious World of Owls (with Jennifer Ackerman)</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-5</link>
+      <guid isPermaLink="false">urn:uuid:19fa979d-30f2-5f36-a5a7-81607adc34dc</guid>
+      <description>Owls conduct much of their lives beyond our view. Jennifer Ackerman explores their remarkable biology and behavior, alongside the people who study them. A conversation about these elusive birds reveals how patient observation can make a familiar animal newly surprising.
+
+Original episode: The Mysterious World of Owls (with Jennifer Ackerman). Published: Mon, 23 Sep 2024 10:30:00 +0000. Source: https://www.econtalk.org/the-mysterious-world-of-owls-with-jennifer-ackerman/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 23 Sep 2024 10:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/7e74c9b7-c6a7-4ec6-9450-155ad6e6f9ec/audio/e825efb7-e435-4f4b-b7c3-8af16cc89bdc/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="63285021" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:05:38</itunes:duration>
+    </item>
+    <item>
+      <title>Yuval Levin on The Fractured Republic</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-6</link>
+      <guid isPermaLink="false">urn:uuid:213f2df2-baae-5a7c-9c43-95258247f3d2</guid>
+      <description>Political nostalgia can point toward very different versions of a better past. Yuval Levin examines that impulse in both major parties and explores the institutions between individuals and government. The discussion asks what communities need as American social life changes.
+
+Original episode: Yuval Levin on The Fractured Republic. Published: Mon, 4 Jul 2016 06:30:00 +0000. Source: https://www.econtalk.org/yuval-levin-on-the-fractured-republic/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 4 Jul 2016 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/130bf00f-e4e8-45d6-ab7a-b45e41deb262/audio/4529b172-0545-4df3-9983-7efbb2856ba0/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="29543047" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:01:29</itunes:duration>
+    </item>
+    <item>
+      <title>Alain Bertaud on Cities, Planning, and Order Without Design</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-7</link>
+      <guid isPermaLink="false">urn:uuid:72d44a0e-4449-5da6-96e3-77dc7d4fd983</guid>
+      <description>A city grows through countless decisions made by residents, businesses, and public officials. Alain Bertaud explores how planning and land markets interact, asking how urban institutions can respond to the needs of the people who live and work there.
+
+Original episode: Alain Bertaud on Cities, Planning, and Order Without Design. Published: Mon, 3 Jun 2019 06:30:00 +0000. Source: https://www.econtalk.org/alain-bertaud-on-cities-planning-and-order-without-design/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 3 Jun 2019 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/52811d3d-ffd3-46e4-89a4-064cdbda6c83/bertaudcities_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="37631048" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:18:20</itunes:duration>
+    </item>
+    <item>
+      <title>Nassim Nicholas Taleb on Black Swans</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-8</link>
+      <guid isPermaLink="false">urn:uuid:6d0c4da7-a9b5-5cfb-83e4-6f89d6903fba</guid>
+      <description>An unlikely event can reshape a history that seemed predictable afterward. Nassim Nicholas Taleb explores uncertainty, extreme outcomes, and the difficulty of distinguishing skill from luck. The discussion asks how we can think more carefully about evidence and the future.
+
+Original episode: Nassim Nicholas Taleb on Black Swans. Published: Mon, 30 Apr 2007 07:30:00 +0000. Source: https://www.econtalk.org/taleb-on-black-swans/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 30 Apr 2007 07:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/4972e12a-3ac0-4f71-8897-8cf714634d60/talebswan_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="20041352" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:23:30</itunes:duration>
+    </item>
+    <item>
+      <title>Annie Duke on the Power of Quitting</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-9</link>
+      <guid isPermaLink="false">urn:uuid:e68ecb84-93eb-5300-acb1-3bd96dd0fa28</guid>
+      <description>Knowing when to stop can be as consequential as knowing how to persist. Annie Duke explores the judgments involved in abandoning a course of action. Experience from poker opens practical questions about uncertainty, commitment, and keeping better possibilities available.
+
+Original episode: Annie Duke on the Power of Quitting. Published: Mon, 28 Nov 2022 11:30:00 +0000. Source: https://www.econtalk.org/annie-duke-on-the-power-of-quitting/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 28 Nov 2022 11:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/a464c81c-2342-4265-874a-91a85c548398/audio/aca09cad-7f11-4830-8b58-0a103fc8c134/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="79288499" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:22:19</itunes:duration>
+    </item>
+    <item>
+      <title>Tyler Cowen on Reading</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#companion-10</link>
+      <guid isPermaLink="false">urn:uuid:97803578-0949-52e8-9a03-cdf20b888357</guid>
+      <description>A conversation between enthusiastic readers becomes an invitation to explore their shelves. Tyler Cowen and Russ Roberts compare habits, favorite books, and disagreements about fiction and nonfiction, considering how reading shapes what interests us and how we understand the world.
+
+Original episode: Tyler Cowen on Reading. Published: Mon, 18 Apr 2022 10:30:00 +0000. Source: https://www.econtalk.org/tyler-cowen-on-reading/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 18 Apr 2022 10:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/3e76af08-7472-4b26-848f-8c50d3d6f1a6/audio/a9263240-7a79-48a2-9aa2-9d613f8d9b1c/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="66260599" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:duration>01:08:46</itunes:duration>
+    </item>
+  </channel>
+</rss>

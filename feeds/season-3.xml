@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Unplanned · Season 3: Freedom, Prosperity, and Institutions</title>
+    <link>https://bradjb911-creator.github.io/Unplanned_Hub/</link>
+    <description>How can people build prosperity, exercise freedom, and sustain institutions worthy of trust? Conversations about trade, innovation, enterprise, and public life explore different answers and the responsibilities that accompany them. Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+    <language>en-us</language>
+    <generator>Unplanned Podcasts static feed builder</generator>
+    <atom:link href="https://bradjb911-creator.github.io/Unplanned_Hub/feeds/season-3.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Unplanned Podcasts · an independent collection</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:image href="https://bradjb911-creator.github.io/Unplanned_Hub/assets/cover.jpg" />
+    <image>
+      <url>https://bradjb911-creator.github.io/Unplanned_Hub/assets/cover.jpg</url>
+      <title>Unplanned · Season 3: Freedom, Prosperity, and Institutions</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/</link>
+    </image>
+    <item>
+      <title>An Open Economy, Shared Opportunity</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e01</link>
+      <guid isPermaLink="false">urn:uuid:faa2ad71-18e7-5176-bcd0-5768a61788e5</guid>
+      <description>Trade connects opportunity across borders while changing the prospects of workers and communities at home. Economist Kimberly Clausing makes a progressive case for an open economy and discusses interventions to soften its costs. The conversation explores how the benefits of exchange might coexist with a stronger commitment to those facing disruption.
+
+Original episode: Kimberly Clausing on Open and the Progressive Case for Free Trade. Published: Mon, 30 Dec 2019 06:30:00 +0000. Source: https://www.econtalk.org/kimberly-clausing-on-open-and-the-progressive-case-for-free-trade/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 30 Dec 2019 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/3f9d1b3a-0861-4fbe-9018-d7e9c2dcac67/clausingfreetrade_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="33000901" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:08:42</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>1</itunes:episode>
+    </item>
+    <item>
+      <title>From Invention to Everyday Life</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e02</link>
+      <guid isPermaLink="false">urn:uuid:919e09f7-71ad-51c9-bab8-a046fc826bfc</guid>
+      <description>A breakthrough becomes useful through the work of making it reliable, affordable, and available. Matt Ridley explores this process of innovation, emphasizing experimentation and the improvements that follow an initial invention. The conversation asks how new possibilities become everyday benefits and what helps people keep discovering better ways to do things.
+
+Original episode: Matt Ridley on How Innovation Works. Published: Mon, 31 Aug 2020 06:30:00 +0000. Source: https://www.econtalk.org/matt-ridley-on-how-innovation-works/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 31 Aug 2020 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/2ce865e0-ce14-4f22-961b-bd673e149bfb/audio/d43d74d5-a966-4199-957e-c063ace799d7/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="34171345" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:11:08</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>2</itunes:episode>
+    </item>
+    <item>
+      <title>The Art of Making Someone Feel Welcome</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e03</link>
+      <guid isPermaLink="false">urn:uuid:4e31a463-00ee-5a13-8186-e7701e78143a</guid>
+      <description>A restaurant serves a meal and creates an experience. Will Guidara draws on his work at Eleven Madison Park to explore the attention, judgment, and leadership behind exceptional hospitality. Stories from the dining room open a conversation about understanding people and helping a team turn small decisions into memorable service.
+
+Original episode: Will Guidara on Unreasonable Hospitality. Published: Mon, 10 Mar 2025 10:30:00 +0000. Source: https://www.econtalk.org/will-guidara-on-unreasonable-hospitality/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 10 Mar 2025 10:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/e389cf6a-03ba-4f41-a1eb-154eee5d2854/audio/a3b02baf-f6dd-468b-9168-b22e427f75cc/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="56187117" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:58:13</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>3</itunes:episode>
+    </item>
+    <item>
+      <title>What Are We Calling Capitalism?</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e04</link>
+      <guid isPermaLink="false">urn:uuid:4b53a895-0825-5068-8970-1ed0a15112b1</guid>
+      <description>A word used in countless arguments can describe several different things. Mike Munger distinguishes voluntary exchange, markets, and capitalism, drawing on economic history and institutional development. The conversation asks how these arrangements relate to one another and what becomes clearer when we give the terms more precise meanings.
+
+Original episode: What Is Capitalism? (with Mike Munger). Published: Mon, 7 Jul 2025 10:30:00 +0000. Source: https://www.econtalk.org/what-is-capitalism-with-mike-munger/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 7 Jul 2025 10:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/5b73a5d1-4f71-4d2e-a843-4a817c2a9b71/audio/f276734e-8eb5-4b7c-9de6-054c295054b8/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="76919067" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:19:48</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>4</itunes:episode>
+    </item>
+    <item>
+      <title>When Different Interests Join Forces</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e05</link>
+      <guid isPermaLink="false">urn:uuid:ce7b139a-837d-5f97-b554-331c6a59011c</guid>
+      <description>People can support the same rule for very different reasons. Bruce Yandle explores alliances between moral campaigners and groups with a financial stake in regulation. Examples involving environmental policy and tobacco open questions about political cooperation, unintended consequences, and how to understand who benefits from the rules we adopt.
+
+Original episode: Bruce Yandle on Bootleggers and Baptists. Published: Mon, 15 Jan 2007 08:10:00 +0000. Source: https://www.econtalk.org/bruce-yandle-on-bootleggers-and-baptists/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 15 Jan 2007 08:10:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/7fe4bde3-5c3c-48de-b142-08c1978a7d77/yandleregulation_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="16511582" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:08:47</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>5</itunes:episode>
+    </item>
+    <item>
+      <title>Compassion and Good Judgment</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e06</link>
+      <guid isPermaLink="false">urn:uuid:b2370985-ab67-5b00-a23e-a7301afd0b94</guid>
+      <description>Feeling another person’s pain can be powerful. How reliably does it guide decisions about helping others? Psychologist Paul Bloom distinguishes emotional empathy from compassion and makes the case for combining care with reason. The discussion explores how our responses to suffering can inform generosity, public policy, and thoughtful action.
+
+Original episode: Paul Bloom on Empathy. Published: Mon, 27 Feb 2017 06:30:00 +0000. Source: https://www.econtalk.org/paul-bloom-on-empathy/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 27 Feb 2017 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/0a2dff7b-ca3f-421f-ba16-78ad9fae9300/audio/347e65cd-23c3-4843-be3d-2323038ce47c/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="32863932" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:08:24</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>6</itunes:episode>
+    </item>
+    <item>
+      <title>What Large Companies Contribute</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e07</link>
+      <guid isPermaLink="false">urn:uuid:6d394685-1144-5423-aacd-b89861bb7b15</guid>
+      <description>Large companies are familiar parts of daily life and frequent subjects of criticism. Tyler Cowen makes a case that their contributions are underappreciated, including in the financial sector. The conversation examines corporate performance, competing judgments about business, and the questions a defense of large firms still needs to answer.
+
+Original episode: Tyler Cowen on Big Business. Published: Mon, 19 Aug 2019 06:30:00 +0000. Source: https://www.econtalk.org/tyler-cowen-on-big-business/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 19 Aug 2019 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/85508432-38a3-42d2-9fbc-d0e68ba9890f/cowenbigbusiness_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="31899750" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:06:24</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>7</itunes:episode>
+    </item>
+    <item>
+      <title>What Is Worth Preserving?</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e08</link>
+      <guid isPermaLink="false">urn:uuid:6c51886d-ecef-5f75-bda8-4a428ad5df48</guid>
+      <description>A society can inherit prosperity and political freedom without fully understanding how they developed. Jonah Goldberg argues that these achievements require active care and examines the pressures of populism, nationalism, and tribal loyalty. The conversation asks how historical understanding and gratitude might contribute to renewing the institutions people rely on.
+
+Original episode: Jonah Goldberg on The Suicide of the West. Published: Mon, 23 Apr 2018 06:30:00 +0000. Source: https://www.econtalk.org/jonah-goldberg-on-the-suicide-of-the-west/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 23 Apr 2018 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/6d56835f-3c87-41a3-91f8-76032c3efc33/audio/1c854cd6-a1e8-4820-9462-a526c7355269/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="41979675" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:27:24</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>8</itunes:episode>
+    </item>
+    <item>
+      <title>The Case for Economic Freedom</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e09</link>
+      <guid isPermaLink="false">urn:uuid:82eb681f-5c21-56c7-8eaa-ec981d05ada3</guid>
+      <description>What connects economic choices to a person’s freedom? Milton Friedman revisits the arguments of Capitalism and Freedom, discussing government, individual liberty, and the social responsibilities of business. The conversation offers a direct encounter with an influential thinker explaining the principles behind his approach to political and economic life.
+
+Original episode: Milton Friedman on Capitalism and Freedom. Published: Mon, 4 Sep 2006 07:25:00 +0000. Source: https://www.econtalk.org/friedman-on-capitalism-and-freedom/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 4 Sep 2006 07:25:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/276f872b-bfb7-47cf-927b-c83dca21e1d2/friedmanfreedom_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="10432888" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:43:28</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>9</itunes:episode>
+    </item>
+    <item>
+      <title>How Moral Minds Differ</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e10</link>
+      <guid isPermaLink="false">urn:uuid:7832de3b-8445-5ff4-967e-e55d27681d86</guid>
+      <description>People can care deeply about doing the right thing and reach very different conclusions. Jonathan Haidt explores the intuitions, emotions, and reasoning behind moral judgment. The conversation asks how our minds support cooperation, defend familiar beliefs, and make understanding another person’s political outlook both difficult and possible.
+
+Original episode: Jonathan Haidt on the Righteous Mind. Published: Mon, 20 Jan 2014 06:30:00 +0000. Source: https://www.econtalk.org/jonathan-haidt-on-the-righteous-mind/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 20 Jan 2014 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/fa9331d1-cc91-4667-b539-24170b5077da/audio/f3bdd0e3-6274-4924-943b-8e0bf133f2b0/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="30271941" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:03:01</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>10</itunes:episode>
+    </item>
+    <item>
+      <title>The Work of Building Institutions</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s3e11</link>
+      <guid isPermaLink="false">urn:uuid:1e43a8b2-19bc-5dfe-8e84-92433e9a124f</guid>
+      <description>Institutions depend on the people who take responsibility for them. Yuval Levin examines weakened trust in American institutions and the work of rebuilding them. The season closes with questions about participation, shared responsibilities, and how the organizations that shape public life might become more worthy of people’s confidence.
+
+Original episode: Yuval Levin on A Time to Build. Published: Mon, 2 Mar 2020 06:30:00 +0000. Source: https://www.econtalk.org/yuval-levin-on-a-time-to-build/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 2 Mar 2020 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/304c1f41-b035-4a85-a8a1-393157cb8dfe/levinbuild_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="33127090" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:08:57</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>11</itunes:episode>
+    </item>
+  </channel>
+</rss>

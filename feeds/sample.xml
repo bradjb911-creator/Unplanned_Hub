@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Unplanned · One-Episode Test</title>
+    <link>https://bradjb911-creator.github.io/Unplanned_Hub/</link>
+    <description>A one-episode feed for testing subscriptions and playback. Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+    <language>en-us</language>
+    <generator>Unplanned Podcasts static feed builder</generator>
+    <atom:link href="https://bradjb911-creator.github.io/Unplanned_Hub/feeds/sample.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Unplanned Podcasts · an independent collection</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:image href="https://bradjb911-creator.github.io/Unplanned_Hub/assets/cover.jpg" />
+    <image>
+      <url>https://bradjb911-creator.github.io/Unplanned_Hub/assets/cover.jpg</url>
+      <title>Unplanned · One-Episode Test</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/</link>
+    </image>
+    <item>
+      <title>Why the Strange Idea Works</title>
+      <link>https://bradjb911-creator.github.io/Unplanned_Hub/#s1e07</link>
+      <guid isPermaLink="false">urn:uuid:dc7ceba9-e50b-5ac6-9e79-6a2e1e0e671d</guid>
+      <description>The cheapest solution is not always the one people want. Advertising executive Rory Sutherland explores the surprising ways that perception, context, and imagination shape our choices. Moving through travel, branding, and everyday decisions, he asks what becomes possible when we pay closer attention to how people actually experience the world.
+
+Original episode: Rory Sutherland on Alchemy. Published: Mon, 11 Nov 2019 06:30:00 +0000. Source: https://www.econtalk.org/rory-sutherland-on-alchemy/.
+
+Independently curated EconTalk conversations. Audio is streamed directly from the original publisher. This collection is not affiliated with or endorsed by EconTalk.</description>
+      <pubDate>Mon, 11 Nov 2019 06:30:00 +0000</pubDate>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/18171784-61bd-46d1-af5a-c38faf46280a/sutherlandalchemy_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="40388930" type="audio/mpeg" />
+      <itunes:author>EconTalk · Russ Roberts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:24:05</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+    </item>
+  </channel>
+</rss>
